@@ -1,0 +1,9 @@
+Options +FollowSymLinks
+RewriteEngine On
+RewriteBase /
+
+RewriteRule ^menu/product/([А-Яа-яA-Za-z0-9-_]+)$ product/index.php?id=$1
+RewriteRule ^menu/([А-Яа-яA-Za-z0-9-_]+)$ menu/index.php?category=$1
+
+ErrorDocument 404 /404notfound/index.php
+
